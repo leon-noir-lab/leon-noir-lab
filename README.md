@@ -1,16 +1,30 @@
-## Hi there 👋
+<!-- Leon Noir Lab — GitHub profile README. Paste this into a public repo named exactly your GitHub username. -->
 
-<!--
-**leon-noir-lab/leon-noir-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./banner.png" alt="Leon Noir Lab" width="100%" />
+</p>
 
-Here are some ideas to get you started:
+<h3 align="center">LEON NOIR LAB</h3>
+<p align="center"><em>small tools, sharp ideas</em></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+I build small, focused tools that remove friction from everyday work —
+and I learn in public, one commit at a time.
+
+**Currently exploring**
+- AI agents as personal infrastructure, not just chatbots
+- Automation for repetitive workflows
+- Clean interfaces with a premium, restrained feel
+
+**Now building**
+- `18-pool` — a smart dashboard that unifies 18 recruitment channels into one submission queue
+
+**Principles**
+- Simplest official route first
+- Ship small, iterate fast
+- Premium is restraint, not decoration
+
+<p align="center">
+  <a href="mailto:leon.noir.lab@gmail.com">leon.noir.lab@gmail.com</a>
+</p>
