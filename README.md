@@ -28,3 +28,4 @@ and I learn in public, one commit at a time.
 <p align="center">
   <a href="mailto:leon.noir.lab@gmail.com">leon.noir.lab@gmail.com</a>
 </p>
+Day 3: first commit from my own machine.
